@@ -96,5 +96,5 @@ Este projeto marca a transição prática de C/Java para Python como stack princ
 
 ## 👤 Autor
 
-**Heitor Cabral** — Estudante de Engenharia de Software @ IFG · Backend / AI / IoT
+**Heitor Cabral** — Estudante de Engenharia de Software @ IFG · Backend / AI 
 🔗 [LinkedIn](https://www.linkedin.com/in/heitorfgfc/) · 💻 [GitHub](https://github.com/heitorcavss)
